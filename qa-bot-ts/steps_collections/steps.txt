@@ -1,0 +1,35 @@
+Step by Step Implementation
+
+1. Extract the zip
+2. Add Folder to your vscode
+3. Open the terminal - npm install
+4. Spend few minutes to understand the code
+
+    a. Multi-Provider Support with Factory Pattern
+        - src/lib/models/factory.ts
+        - src/lib/models/testleafChat.ts
+    b. ChatPromptTemplate
+        - src/lib/prompts.ts
+    c. MongoDB
+        - src/lib/vectorstore/resumeVectorStore.ts
+    d. Chaining with Sequence
+        - src/lib/chain.ts
+
+5. Update the .env file with the below and save
+
+    a. groq id
+    b. MONGODB_URI
+    c. MONGODB_DB_NAME
+    d. MONGODB_COLLECTION
+    e. MONGODB_VECTOR_INDEX
+    f. MONGODB_BM25_INDEX
+
+6. start the server - npm run dev (8787)
+
+    a. Confirm the mongo db is connected
+    b. Confirm Server ready text
+
+7. Open postman and import the collection
+
+    a. Run each API endpoint and confirm it is working
+    b. Also observe the API calls happening in the logs
